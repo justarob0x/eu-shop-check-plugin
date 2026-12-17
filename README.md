@@ -8,10 +8,10 @@ Ask Claude "check my shop example-shop.de for EU rules". The plugin's skill call
 
 ## What it sends and fetches
 
-The shop address you give is sent to the plugin's server. The server fetches that shop's home page and up to a dozen product pages, without cookies or credentials, and returns a summary. It is read-only: it changes nothing on the shop and stores no page content.
+The shop address you give is sent to the plugin's server. The server fetches that shop's home page and up to a dozen product pages, without cookies or credentials, and returns a summary. It is read-only: it changes nothing on the shop and stores neither the address nor any page content.
 
 ## Limits
 
 It reads served HTML only. "Could not find" does not mean the shop lacks something. It is not legal advice.
 
-Status: local spike, not published. The server address in `.mcp.json` is a local test address.
+Privacy: https://shopcheck.justarobot.online/privacy · Support: support+shopcheck@justarobot.online

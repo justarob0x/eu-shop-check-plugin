@@ -2,7 +2,7 @@
   "mcpServers": {
     "eu-shop-check": {
       "type": "http",
-      "url": "http://127.0.0.1:8787/mcp"
+      "url": "https://shopcheck.justarobot.online/mcp"
     }
   }
 }
