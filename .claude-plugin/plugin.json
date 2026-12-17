@@ -8,6 +8,10 @@
     "url": "https://justarobot.online"
   },
   "license": "MIT",
+  "keywords": ["ecommerce", "eu", "consumer-law", "green-claims", "compliance", "shopify"],
   "homepage": "https://shopcheck.justarobot.online/",
+  "repository": "https://github.com/justarob0x/eu-shop-check-plugin",
+  "documentationUrl": "https://shopcheck.justarobot.online/",
+  "supportUrl": "https://shopcheck.justarobot.online/",
   "privacyPolicyUrl": "https://shopcheck.justarobot.online/privacy"
 }
