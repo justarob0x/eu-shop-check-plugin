@@ -1,0 +1,8 @@
+{
+  "name": "eu-shop-check",
+  "displayName": "EU Shop Check",
+  "version": "0.0.1",
+  "description": "Reads an online shop's public pages and reports which EU consumer-law notices and wording could and could not be found. Read-only. By justarobot.",
+  "author": { "name": "Universal Exporters LLC", "url": "https://justarobot.online" },
+  "license": "MIT"
+}
